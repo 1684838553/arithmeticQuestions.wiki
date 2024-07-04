@@ -17,3 +17,10 @@ function binToDec(bin) {
 
 console.log(binToDec("1010"));  // 输出 10
 ```
+
+### 16进制排序
+```javascript
+// 先转成十进制在排序
+array.sort((a, b) => parseInt(a, 16) - parseInt(b, 16))
+```
+
